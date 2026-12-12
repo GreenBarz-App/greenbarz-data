@@ -1,39 +1,19 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "source": "CFTC Disaggregated Futures-Only",
   "contracts": [
     {
       "contract": "GOLD",
       "cftc_name": "GOLD - COMMODITY EXCHANGE INC.",
-      "date": "2026-12-01",
-      "mm_long": 120824,
-      "mm_short": 28530,
-      "mm_net": 92294,
+      "date": "2026-12-08",
+      "mm_long": 124338,
+      "mm_short": 25487,
+      "mm_net": 98851,
       "com_long": 0,
       "com_short": 0,
       "com_net": 0,
-      "oi": 349733,
+      "oi": 352525,
       "history": [
-        {
-          "date": "2026-09-08",
-          "mm_long": 145804,
-          "mm_short": 10832,
-          "mm_net": 134972,
-          "com_long": 0,
-          "com_short": 0,
-          "com_net": 0,
-          "oi": 411227
-        },
-        {
-          "date": "2026-09-08",
-          "mm_long": 0,
-          "mm_short": 463,
-          "mm_net": -463,
-          "com_long": 0,
-          "com_short": 0,
-          "com_net": 0,
-          "oi": 87451
-        },
         {
           "date": "2026-09-15",
           "mm_long": 0,
@@ -273,31 +253,41 @@
           "com_short": 0,
           "com_net": 0,
           "oi": 349733
+        },
+        {
+          "date": "2026-12-08",
+          "mm_long": 0,
+          "mm_short": 961,
+          "mm_net": -961,
+          "com_long": 0,
+          "com_short": 0,
+          "com_net": 0,
+          "oi": 63295
+        },
+        {
+          "date": "2026-12-08",
+          "mm_long": 124338,
+          "mm_short": 25487,
+          "mm_net": 98851,
+          "com_long": 0,
+          "com_short": 0,
+          "com_net": 0,
+          "oi": 352525
         }
       ]
     },
     {
       "contract": "SILVER",
       "cftc_name": "SILVER - COMMODITY EXCHANGE INC.",
-      "date": "2026-12-01",
-      "mm_long": 16514,
-      "mm_short": 17651,
-      "mm_net": -1137,
+      "date": "2026-12-08",
+      "mm_long": 15667,
+      "mm_short": 19067,
+      "mm_net": -3400,
       "com_long": 0,
       "com_short": 0,
       "com_net": 0,
-      "oi": 107794,
+      "oi": 114547,
       "history": [
-        {
-          "date": "2026-07-14",
-          "mm_long": 17554,
-          "mm_short": 6053,
-          "mm_net": 11501,
-          "com_long": 0,
-          "com_short": 0,
-          "com_net": 0,
-          "oi": 105023
-        },
         {
           "date": "2026-07-21",
           "mm_long": 18204,
@@ -547,31 +537,31 @@
           "com_short": 0,
           "com_net": 0,
           "oi": 107794
+        },
+        {
+          "date": "2026-12-08",
+          "mm_long": 15667,
+          "mm_short": 19067,
+          "mm_net": -3400,
+          "com_long": 0,
+          "com_short": 0,
+          "com_net": 0,
+          "oi": 114547
         }
       ]
     },
     {
       "contract": "COPPER",
       "cftc_name": "COPPER- #1 - COMMODITY EXCHANGE INC.",
-      "date": "2026-12-01",
-      "mm_long": 43281,
-      "mm_short": 24940,
-      "mm_net": 18341,
+      "date": "2026-12-08",
+      "mm_long": 45895,
+      "mm_short": 22469,
+      "mm_net": 23426,
       "com_long": 0,
       "com_short": 0,
       "com_net": 0,
-      "oi": 287487,
+      "oi": 288583,
       "history": [
-        {
-          "date": "2026-06-09",
-          "mm_long": 87096,
-          "mm_short": 17892,
-          "mm_net": 69204,
-          "com_long": 0,
-          "com_short": 0,
-          "com_net": 0,
-          "oi": 274331
-        },
         {
           "date": "2026-06-16",
           "mm_long": 84705,
@@ -821,31 +811,31 @@
           "com_short": 0,
           "com_net": 0,
           "oi": 287487
+        },
+        {
+          "date": "2026-12-08",
+          "mm_long": 45895,
+          "mm_short": 22469,
+          "mm_net": 23426,
+          "com_long": 0,
+          "com_short": 0,
+          "com_net": 0,
+          "oi": 288583
         }
       ]
     },
     {
       "contract": "PLATINUM",
       "cftc_name": "PLATINUM - NEW YORK MERCANTILE EXCHANGE",
-      "date": "2026-12-01",
-      "mm_long": 18168,
-      "mm_short": 24179,
-      "mm_net": -6011,
+      "date": "2026-12-08",
+      "mm_long": 18929,
+      "mm_short": 25988,
+      "mm_net": -7059,
       "com_long": 0,
       "com_short": 0,
       "com_net": 0,
-      "oi": 108726,
+      "oi": 113192,
       "history": [
-        {
-          "date": "2026-06-09",
-          "mm_long": 15442,
-          "mm_short": 7168,
-          "mm_net": 8274,
-          "com_long": 0,
-          "com_short": 0,
-          "com_net": 0,
-          "oi": 62457
-        },
         {
           "date": "2026-06-16",
           "mm_long": 14700,
@@ -1095,31 +1085,31 @@
           "com_short": 0,
           "com_net": 0,
           "oi": 108726
+        },
+        {
+          "date": "2026-12-08",
+          "mm_long": 18929,
+          "mm_short": 25988,
+          "mm_net": -7059,
+          "com_long": 0,
+          "com_short": 0,
+          "com_net": 0,
+          "oi": 113192
         }
       ]
     },
     {
       "contract": "PALLADIUM",
       "cftc_name": "PALLADIUM - NEW YORK MERCANTILE EXCHANGE",
-      "date": "2026-12-01",
-      "mm_long": 4595,
-      "mm_short": 22053,
-      "mm_net": -17458,
+      "date": "2026-12-08",
+      "mm_long": 4602,
+      "mm_short": 20847,
+      "mm_net": -16245,
       "com_long": 0,
       "com_short": 0,
       "com_net": 0,
-      "oi": 28620,
+      "oi": 27347,
       "history": [
-        {
-          "date": "2026-06-09",
-          "mm_long": 4700,
-          "mm_short": 9160,
-          "mm_net": -4460,
-          "com_long": 0,
-          "com_short": 0,
-          "com_net": 0,
-          "oi": 17455
-        },
         {
           "date": "2026-06-16",
           "mm_long": 5146,
@@ -1369,6 +1359,16 @@
           "com_short": 0,
           "com_net": 0,
           "oi": 28620
+        },
+        {
+          "date": "2026-12-08",
+          "mm_long": 4602,
+          "mm_short": 20847,
+          "mm_net": -16245,
+          "com_long": 0,
+          "com_short": 0,
+          "com_net": 0,
+          "oi": 27347
         }
       ]
     }
