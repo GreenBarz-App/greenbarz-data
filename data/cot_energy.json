@@ -1,29 +1,19 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "source": "CFTC Disaggregated Futures-Only",
   "contracts": [
     {
       "contract": "WTI",
       "cftc_name": "CRUDE OIL, LIGHT SWEET-WTI - ICE FUTURES EUROPE",
-      "date": "2026-12-16",
-      "mm_long": 12391,
-      "mm_short": 18607,
-      "mm_net": -6216,
+      "date": "2026-12-21",
+      "mm_long": 13676,
+      "mm_short": 17882,
+      "mm_net": -4206,
       "com_long": 0,
       "com_short": 0,
       "com_net": 0,
-      "oi": 698727,
+      "oi": 677549,
       "history": [
-        {
-          "date": "2026-06-30",
-          "mm_long": 3826,
-          "mm_short": 18483,
-          "mm_net": -14657,
-          "com_long": 0,
-          "com_short": 0,
-          "com_net": 0,
-          "oi": 806905
-        },
         {
           "date": "2026-07-07",
           "mm_long": 5080,
@@ -273,31 +263,31 @@
           "com_short": 0,
           "com_net": 0,
           "oi": 698727
+        },
+        {
+          "date": "2026-12-21",
+          "mm_long": 13676,
+          "mm_short": 17882,
+          "mm_net": -4206,
+          "com_long": 0,
+          "com_short": 0,
+          "com_net": 0,
+          "oi": 677549
         }
       ]
     },
     {
       "contract": "WTI_NYM",
       "cftc_name": "WTI FINANCIAL CRUDE OIL - NEW YORK MERCANTILE EXCHANGE",
-      "date": "2026-12-16",
+      "date": "2026-12-21",
       "mm_long": 0,
       "mm_short": 0,
       "mm_net": 0,
       "com_long": 0,
       "com_short": 0,
       "com_net": 0,
-      "oi": 186507,
+      "oi": 190528,
       "history": [
-        {
-          "date": "2026-06-30",
-          "mm_long": 0,
-          "mm_short": 0,
-          "mm_net": 0,
-          "com_long": 0,
-          "com_short": 0,
-          "com_net": 0,
-          "oi": 222308
-        },
         {
           "date": "2026-07-07",
           "mm_long": 0,
@@ -547,6 +537,16 @@
           "com_short": 0,
           "com_net": 0,
           "oi": 186507
+        },
+        {
+          "date": "2026-12-21",
+          "mm_long": 0,
+          "mm_short": 0,
+          "mm_net": 0,
+          "com_long": 0,
+          "com_short": 0,
+          "com_net": 0,
+          "oi": 190528
         }
       ]
     },
